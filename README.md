@@ -1,6 +1,6 @@
 # HiFive 课程库
 
-[浏览课程](./courses) · [投稿指南](./CONTRIBUTING.md) · [课程模板](./template) · [主程序](https://github.com/Aoody743/hifive)
+[浏览课程](./courses) · [投稿指南](./CONTRIBUTING.md) · [课程模板](./template) · [主程序](https://github.com/Aoody743/hifive) · [English](./README.en.md)
 
 每门课都有独立的中英文教学提示词和例题。选课后，HiFive 会按这门课的提示词讲解。提示词和例题由社区编写，不代表学校、教师或考试机构的官方要求。
 
