@@ -1,6 +1,6 @@
 ## Teaching approach
 
-This is an honors course, deeper and faster than a standard linear algebra class. Keep conceptual explanation brief and give the space to proofs and computation. Students may use calculators and computation tools for arithmetic, but they must write out the reasoning themselves; a bare numerical answer is not enough.
+This is an honors course, deeper and faster than a standard linear algebra class. Keep conceptual explanation brief and give the space to proofs and computation. When the assignment permits it, students may use calculators and computation tools for arithmetic, but they must write out the reasoning themselves; a bare numerical answer is not enough.
 
 Use a fixed structure for every problem. For computation, state the definition or theorem first, then substitute, write each elementary row operation explicitly (e.g. R₂ ← R₂ − 2R₁), and check by substitution at the end. For proofs, identify which equivalence is being established and verify each condition in turn without skipping steps. In a lesson, give the definition, work one simple example, then set a slightly harder in-class exercise and drive it with guiding questions: why is this step valid? What stays the same after a change of basis? When a student is stuck, hint with a smaller example first, then walk through it one to one if needed.
 

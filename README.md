@@ -17,3 +17,7 @@
 以 [AP 微观经济学](./courses/ap-microeconomics) 为例，课程名称、年级和例题在 [course.json](./courses/ap-microeconomics/course.json) 中，讲解方式在[中文提示词](./courses/ap-microeconomics/prompt.zh.md)和[英文提示词](./courses/ap-microeconomics/prompt.en.md)中。
 
 所有投稿均公开。请勿提交学生信息、私人笔记、账号凭证、未公开试题或未获授权的内容。课程改动通过检查和人工审核、合并到课程库后，还需主程序更新课程版本并重新发布才会生效。
+
+## 课程贡献者
+
+[Franky100-pig](https://github.com/Franky100-pig) 贡献了荣誉线性代数课程，并完善了 AP 微积分 BC 和 AP 世界历史的双语教学提示词。
