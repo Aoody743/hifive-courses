@@ -1,0 +1,21 @@
+{
+  "zh": "AP 英语语言与写作",
+  "en": "AP English Language and Composition",
+  "group": "ap",
+  "subject": "english",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "order": 90,
+  "example": {
+    "zh": {
+      "question": "演讲中把 “you” 换成 “we”，论证会怎样变化？",
+      "answer": "“We” 把演讲者也放进了要承担责任的人群。再看后面的行动号召，听众会觉得自己受到了邀请，还是指责？"
+    },
+    "en": {
+      "question": "What changes when a speaker switches from “you” to “we”?",
+      "answer": "“We” makes the speaker share responsibility. Read the call to action again. Does it now sound like an invitation to act together?"
+    }
+  }
+}

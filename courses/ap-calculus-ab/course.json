@@ -1,0 +1,21 @@
+{
+  "zh": "AP 微积分 AB",
+  "en": "AP Calculus AB",
+  "group": "ap",
+  "subject": "math",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "order": 40,
+  "example": {
+    "zh": {
+      "question": "导数在某一点为零，为什么函数还在递增？",
+      "answer": "看这个点两侧的导数符号。比如三次函数的图像可以在原点短暂变平，两侧斜率仍然都为正。"
+    },
+    "en": {
+      "question": "Can a function keep increasing through a point with zero slope?",
+      "answer": "Check the sign of the derivative on both sides. The graph of the cube function flattens at zero and has positive slopes on either side."
+    }
+  }
+}

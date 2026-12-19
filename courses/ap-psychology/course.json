@@ -1,0 +1,21 @@
+{
+  "zh": "AP 心理学",
+  "en": "AP Psychology",
+  "group": "ap",
+  "subject": "society",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "order": 200,
+  "example": {
+    "zh": {
+      "question": "熬夜的人更焦虑，能据此说熬夜导致焦虑吗？",
+      "answer": "先看研究设计。考试压力可能同时影响睡眠和焦虑，也可能是焦虑让人晚睡。相关数据本身无法区分这些解释。"
+    },
+    "en": {
+      "question": "Do higher anxiety scores among late sleepers prove that staying up causes anxiety?",
+      "answer": "Exam stress could affect both sleep and anxiety. Anxiety could also delay sleep. A correlation alone cannot distinguish these explanations."
+    }
+  }
+}

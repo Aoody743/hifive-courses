@@ -1,0 +1,21 @@
+{
+  "zh": "AP 世界史",
+  "en": "AP World History: Modern",
+  "group": "ap",
+  "subject": "society",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "order": 250,
+  "example": {
+    "zh": {
+      "question": "同一次跨洋交流，为什么会带来相反的人口变化？",
+      "answer": "比较两条路径。传入美洲的疾病加剧了当地人口损失，传到欧洲的高产作物则提高了部分地区的粮食供给。"
+    },
+    "en": {
+      "question": "How could the same ocean crossings drive opposite population trends?",
+      "answer": "Trace two routes. Disease increased mortality in the Americas, while productive American crops raised food supplies in parts of Europe."
+    }
+  }
+}

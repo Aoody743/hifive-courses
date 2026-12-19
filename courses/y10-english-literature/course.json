@@ -1,0 +1,20 @@
+{
+  "zh": "Y10 英语文学",
+  "en": "Y10 English Literature",
+  "group": "english",
+  "subject": "english",
+  "grades": [
+    "Y10"
+  ],
+  "order": 390,
+  "example": {
+    "zh": {
+      "question": "叙述者从“我们”换成“我”，值得写进分析吗？",
+      "answer": "把代词变化前后的句子并排读。如果“我”只在承担责任时出现，这个转折可能把集体经历变成个人告白。"
+    },
+    "en": {
+      "question": "Is the switch from “we” to “I” worth analyzing?",
+      "answer": "Compare the sentences side by side. If “I” appears only when someone accepts responsibility, a collective memory may have become a confession."
+    }
+  }
+}

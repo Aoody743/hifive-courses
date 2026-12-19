@@ -1,0 +1,21 @@
+{
+  "zh": "AP 统计学",
+  "en": "AP Statistics",
+  "group": "ap",
+  "subject": "math",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "order": 230,
+  "example": {
+    "zh": {
+      "question": "95% 置信区间，能说参数有 95% 的概率落在这里吗？",
+      "answer": "参数是固定的。反复抽样并用同一种方法构造区间，长期来看约 95% 的区间会覆盖真实参数。"
+    },
+    "en": {
+      "question": "Does a 95% confidence interval give the parameter a 95% chance of being inside?",
+      "answer": "The parameter is fixed. Over repeated samples, about 95% of intervals built by this procedure will cover it."
+    }
+  }
+}

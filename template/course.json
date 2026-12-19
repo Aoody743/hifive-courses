@@ -1,0 +1,18 @@
+{
+  "zh": "天文观测入门",
+  "en": "Introduction to Astronomy",
+  "subject": "science",
+  "group": "general",
+  "grades": ["Y10", "Y11", "Y12"],
+  "keywords": ["星空", "stargazing"],
+  "example": {
+    "zh": {
+      "question": "为什么在城市中心能看到的星星比较少？",
+      "answer": "城市灯光在大气中散射，使夜空背景变亮。暗星和背景之间的亮度差就不容易分辨了。可以选同一个星座，比较两地能数出的星星。"
+    },
+    "en": {
+      "question": "Why are fewer stars visible in the city center?",
+      "answer": "Scattered city light brightens the sky. A faint star is harder to distinguish against that background. Count the visible stars in the same constellation from two locations."
+    }
+  }
+}

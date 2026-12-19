@@ -1,0 +1,20 @@
+{
+  "zh": "Y9 EAP",
+  "en": "Y9 EAP",
+  "group": "english",
+  "subject": "english",
+  "grades": [
+    "Y9"
+  ],
+  "order": 340,
+  "example": {
+    "zh": {
+      "question": "怎么用一句英文总结一段话？",
+      "answer": "先找出作者想说明的事，再去掉例子。如果原文列举了骑车、步行和游泳的好处，可以用 Regular exercise improves health. 概括共同点。"
+    },
+    "en": {
+      "question": "How can I summarize a paragraph in one sentence?",
+      "answer": "Look for the point the examples share. If the paragraph describes the health benefits of cycling, walking and swimming, try “Regular exercise improves health.”"
+    }
+  }
+}

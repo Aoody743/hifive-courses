@@ -1,0 +1,21 @@
+{
+  "zh": "AP 生物",
+  "en": "AP Biology",
+  "group": "ap",
+  "subject": "science",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "order": 20,
+  "example": {
+    "zh": {
+      "question": "光照加倍，光合速率为什么几乎没变？",
+      "answer": "曲线已经接近平坦，别的因素可能限制了光合作用。保持光照和温度不变，对比不同二氧化碳浓度下的速率。"
+    },
+    "en": {
+      "question": "Why did doubling the light barely change photosynthesis?",
+      "answer": "The curve has flattened. Another factor may now limit the rate. Compare carbon dioxide levels while keeping light and temperature fixed."
+    }
+  }
+}

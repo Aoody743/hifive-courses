@@ -1,0 +1,22 @@
+{
+  "zh": "AP 微积分 BC",
+  "en": "AP Calculus BC",
+  "group": "ap",
+  "subject": "math",
+  "grades": [
+    "Y10",
+    "Y11",
+    "Y12"
+  ],
+  "order": 50,
+  "example": {
+    "zh": {
+      "question": "水流速率的积分是负数，水箱里还有水吗？",
+      "answer": "积分给出水量的净变化。开始有 50 升，净流出 12 升，最后就剩 38 升。先在图上标出初始值。"
+    },
+    "en": {
+      "question": "If the integral of the net flow rate is negative, is the tank empty?",
+      "answer": "The integral measures change. Start with 50 liters and lose a net 12 liters, and 38 liters remain. Label the starting amount first."
+    }
+  }
+}

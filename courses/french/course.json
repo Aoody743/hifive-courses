@@ -1,0 +1,22 @@
+{
+  "zh": "法语",
+  "en": "French",
+  "group": "languages",
+  "subject": "other",
+  "grades": [
+    "Y10",
+    "Y11",
+    "Y12"
+  ],
+  "order": 490,
+  "example": {
+    "zh": {
+      "question": "法语里“我在这里学了两年”怎么区分还在学和已结束？",
+      "answer": "还在学可以说 J’étudie ici depuis deux ans。已经结束则用 J’ai étudié ici pendant deux ans。前一句强调延续，后一句交代时长。"
+    },
+    "en": {
+      "question": "How can I say in French whether I still study here after two years?",
+      "answer": "J’étudie ici depuis deux ans means you still do. J’ai étudié ici pendant deux ans describes a completed period."
+    }
+  }
+}

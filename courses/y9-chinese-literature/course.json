@@ -1,0 +1,20 @@
+{
+  "zh": "Y9 中国文学",
+  "en": "Y9 Chinese Literature",
+  "group": "chinese",
+  "subject": "other",
+  "grades": [
+    "Y9"
+  ],
+  "order": 450,
+  "example": {
+    "zh": {
+      "question": "“悠然见南山”中的“见”能换成“望”吗？",
+      "answer": "“望”带有主动寻找的意味。“见”让南山在采菊时自然进入视线，和“悠然”的心境更契合。"
+    },
+    "en": {
+      "question": "Why use 见 rather than 望 in “悠然见南山”?",
+      "answer": "望 suggests looking deliberately. With 见 the mountain comes into view as the speaker picks flowers, matching the ease of 悠然."
+    }
+  }
+}

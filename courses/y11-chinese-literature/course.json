@@ -1,0 +1,20 @@
+{
+  "zh": "Y11 中国文学",
+  "en": "Y11 Chinese Literature",
+  "group": "chinese",
+  "subject": "other",
+  "grades": [
+    "Y11"
+  ],
+  "order": 470,
+  "example": {
+    "zh": {
+      "question": "《孔乙己》里小伙计的看法等于作者的看法吗？",
+      "answer": "把小伙计跟着众人发笑的场面和孔乙己最后一次来店的细节对读。叙述者习以为常的冷漠，恰好让读者感到不安。"
+    },
+    "en": {
+      "question": "Does the young narrator of Kong Yiji speak for the author?",
+      "answer": "Compare his laughter with the details of Kong’s last visit. What seems ordinary to the narrator may trouble the reader."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "zh": "AP 艺术史",
+  "en": "AP Art History",
+  "group": "ap",
+  "subject": "society",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "order": 10,
+  "example": {
+    "zh": {
+      "question": "只看一幅肖像，怎么论证画中人的地位？",
+      "answer": "先标出视线高度和人物占画面的比例。仰视会强化威严，再查作品原来的陈列地点，判断谁会看到它。"
+    },
+    "en": {
+      "question": "How can I argue that a portrait conveys power?",
+      "answer": "Mark the viewer’s eye level and the space the sitter occupies. A low viewpoint can suggest authority. Who saw the work in its original setting?"
+    }
+  }
+}

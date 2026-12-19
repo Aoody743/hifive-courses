@@ -1,0 +1,23 @@
+name: Validate courses
+on: [pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Aoody743/hifive
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --workspace @hfi/shared --ignore-scripts --no-audit
+      - uses: actions/checkout@v4
+        with:
+          path: course-library
+          persist-credentials: false
+      - run: npm run courses:check

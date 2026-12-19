@@ -1,0 +1,20 @@
+{
+  "zh": "Y9 数学",
+  "en": "Y9 Mathematics",
+  "group": "stem",
+  "subject": "math",
+  "grades": [
+    "Y9"
+  ],
+  "order": 260,
+  "example": {
+    "zh": {
+      "question": "解方程时，两边同时除以未知数为什么会丢解？",
+      "answer": "除法要求除数不为零。先把零代回原式检验，再讨论未知数非零时能否约去。"
+    },
+    "en": {
+      "question": "Why can dividing both sides by the variable lose a solution?",
+      "answer": "Division excludes zero. Test zero in the original equation before canceling the variable in the nonzero case."
+    }
+  }
+}

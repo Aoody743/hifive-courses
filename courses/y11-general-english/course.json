@@ -1,0 +1,20 @@
+{
+  "zh": "Y11 General English",
+  "en": "Y11 General English",
+  "group": "english",
+  "subject": "english",
+  "grades": [
+    "Y11"
+  ],
+  "order": 440,
+  "example": {
+    "zh": {
+      "question": "怎样修改 Online classes always improve learning 这个论点？",
+      "answer": "先缩小范围。录播课允许反复回看，可能帮助需要更多练习的学生。再回应缺少即时反馈的局限。"
+    },
+    "en": {
+      "question": "How can I revise “Online classes always improve learning”?",
+      "answer": "Narrow the claim. Recorded lessons may help students who need repeated practice. Then address the drawback of delayed feedback."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "zh": "AP 物理 C：力学",
+  "en": "AP Physics C: Mechanics",
+  "group": "ap",
+  "subject": "science",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "order": 190,
+  "example": {
+    "zh": {
+      "question": "阻力与速度成正比时，小球能在有限时间内达到终端速度吗？",
+      "answer": "从静止下落时，速度越大，合力越小。解运动方程可见，速度与终端速度的差按指数衰减，始终大于零。"
+    },
+    "en": {
+      "question": "Can a falling ball reach terminal speed in finite time under linear drag?",
+      "answer": "Starting from rest, net force falls as speed rises. Solving the equation of motion gives an exponentially decaying gap to terminal speed that never reaches zero."
+    }
+  }
+}

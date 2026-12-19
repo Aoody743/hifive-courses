@@ -1,0 +1,1 @@
+Help students distinguish observations from inferences. Check the date, time, direction and weather before comparing observations. Ask for missing entries and identify factors that could affect the result.

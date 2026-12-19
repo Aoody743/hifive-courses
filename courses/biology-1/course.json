@@ -1,0 +1,20 @@
+{
+  "zh": "Y9 生物",
+  "en": "Y9 Biology",
+  "group": "stem",
+  "subject": "science",
+  "grades": [
+    "Y9"
+  ],
+  "order": 290,
+  "example": {
+    "zh": {
+      "question": "为什么小肠内壁有这么多褶皱？",
+      "answer": "把褶皱在图上展开，同样长度的肠段就有更大的接触面积。绒毛和微绒毛进一步扩大吸收面积。"
+    },
+    "en": {
+      "question": "Why is the lining of the small intestine folded?",
+      "answer": "Unfold it in a sketch to see the extra surface available for absorption. Villi and microvilli increase that surface further."
+    }
+  }
+}

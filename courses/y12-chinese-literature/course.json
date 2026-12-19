@@ -1,0 +1,20 @@
+{
+  "zh": "Y12 中国文学",
+  "en": "Y12 Chinese Literature",
+  "group": "chinese",
+  "subject": "other",
+  "grades": [
+    "Y12"
+  ],
+  "order": 480,
+  "example": {
+    "zh": {
+      "question": "怎样比较《故乡》和《祝福》中的返乡者？",
+      "answer": "从两位叙述者与旧识的重逢切入。比较闰土的称呼和祥林嫂的追问，分析返乡者各自感受到的隔阂。"
+    },
+    "en": {
+      "question": "How can I compare the returning narrators in My Old Home and New Year’s Sacrifice?",
+      "answer": "Compare how Runtu addresses the narrator with the questions Xianglin’s Wife asks. What distance does each encounter expose?"
+    }
+  }
+}

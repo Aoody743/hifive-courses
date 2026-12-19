@@ -1,0 +1,21 @@
+{
+  "zh": "Y10 ECC",
+  "en": "Y10 ECC",
+  "group": "english",
+  "subject": "english",
+  "grades": [
+    "Y10"
+  ],
+  "y10Program": 3,
+  "order": 370,
+  "example": {
+    "zh": {
+      "question": "小组讨论时，怎么用英语礼貌地提出不同意见？",
+      "answer": "同学说 “Let’s meet after school.” 你可以接 “That works for me, but what about the bus riders? Could we meet at lunch?” 先回应提议，再说出顾虑和替代方案。"
+    },
+    "en": {
+      "question": "How can I disagree politely in a group discussion?",
+      "answer": "A classmate says, “Let’s meet after school.” Try “That works for me, but what about the bus riders? Could we meet at lunch?” You acknowledge the idea, raise a concern and suggest an alternative."
+    }
+  }
+}

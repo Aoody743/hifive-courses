@@ -1,0 +1,20 @@
+{
+  "zh": "Y9 物理",
+  "en": "Y9 Physics",
+  "group": "stem",
+  "subject": "science",
+  "grades": [
+    "Y9"
+  ],
+  "order": 270,
+  "example": {
+    "zh": {
+      "question": "位置随时间的图像向下倾斜，物体在减速吗？",
+      "answer": "斜率为负只说明速度方向为负。比较斜率的绝对值，线越陡，速率越大。"
+    },
+    "en": {
+      "question": "Does a falling position-time graph mean slowing down?",
+      "answer": "A negative slope indicates direction. Compare the steepness of the line to tell whether speed increases or decreases."
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "zh": "Y10 中国文学",
+  "en": "Y10 Chinese Literature",
+  "group": "chinese",
+  "subject": "other",
+  "grades": [
+    "Y10"
+  ],
+  "order": 460,
+  "example": {
+    "zh": {
+      "question": "《春望》里的“春”为什么读起来这么悲？",
+      "answer": "“草木深”写春日生长，也暗示城中荒芜。再读“感时花溅泪”，春景越鲜明，忧伤越强烈。"
+    },
+    "en": {
+      "question": "Why does spring feel so bleak in Du Fu’s Spring View?",
+      "answer": "草木深 suggests both growth and neglect in the capital. In 感时花溅泪 even blossoms carry grief."
+    }
+  }
+}

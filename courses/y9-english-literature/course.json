@@ -1,0 +1,20 @@
+{
+  "zh": "Y9 英语文学",
+  "en": "Y9 English Literature",
+  "group": "english",
+  "subject": "english",
+  "grades": [
+    "Y9"
+  ],
+  "order": 380,
+  "example": {
+    "zh": {
+      "question": "麦克白为什么觉得海水都洗不净手上的血？",
+      "answer": "他想象手上的血会把整片海染红。夸张把看得见的血迹变成无法摆脱的负罪感。引用时按手头版本核对第二幕第二场的行号。"
+    },
+    "en": {
+      "question": "Why does Macbeth imagine the ocean cannot wash his hands clean?",
+      "answer": "He imagines his hands turning the ocean red. The exaggeration turns a visible stain into lasting guilt. Check line numbers in your edition of Act 2, Scene 2."
+    }
+  }
+}

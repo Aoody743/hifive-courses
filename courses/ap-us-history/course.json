@@ -1,0 +1,21 @@
+{
+  "zh": "AP 美国史",
+  "en": "AP United States History",
+  "group": "ap",
+  "subject": "society",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "order": 240,
+  "example": {
+    "zh": {
+      "question": "怎样用一份移民家书研究美国工业化？",
+      "answer": "把信里的工时和工资放回具体城市和年份。再用当地工厂记录交叉核对，判断个人经历是否具有代表性。"
+    },
+    "en": {
+      "question": "What can an immigrant letter reveal about US industrialization?",
+      "answer": "Place the reported wages and hours in a city and year. Check factory records to see how representative this experience was."
+    }
+  }
+}

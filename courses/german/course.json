@@ -1,0 +1,22 @@
+{
+  "zh": "德语",
+  "en": "German",
+  "group": "languages",
+  "subject": "other",
+  "grades": [
+    "Y10",
+    "Y11",
+    "Y12"
+  ],
+  "order": 500,
+  "example": {
+    "zh": {
+      "question": "德语里为什么说 weil ich heute lerne，而不是 weil ich lerne heute？",
+      "answer": "weil 引导从句，变位动词放到句末。把主句 Ich lerne heute 和从句 weil ich heute lerne 对照着读。"
+    },
+    "en": {
+      "question": "Why is it weil ich heute lerne and not weil ich lerne heute?",
+      "answer": "Weil introduces a subordinate clause. Move the conjugated verb from second position in Ich lerne heute to the end in weil ich heute lerne."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "zh": "AP 网络安全",
+  "en": "AP Cybersecurity",
+  "group": "ap",
+  "subject": "other",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "order": 80,
+  "example": {
+    "zh": {
+      "question": "社团报名表只让负责人看，为什么还要少收个人信息？",
+      "answer": "限制阅读范围能保护保密性。只收活动需要的信息，还能减少同学交出的隐私。比如排班只需知道有空的时段。"
+    },
+    "en": {
+      "question": "Why limit the data on a sign-up form if only organizers see it?",
+      "answer": "Restricted access protects confidentiality. Collecting less also protects privacy. A shift planner may only need available time slots."
+    }
+  }
+}

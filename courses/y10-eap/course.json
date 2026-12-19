@@ -1,0 +1,21 @@
+{
+  "zh": "Y10 EAP",
+  "en": "Y10 EAP",
+  "group": "english",
+  "subject": "english",
+  "grades": [
+    "Y10"
+  ],
+  "y10Program": 4,
+  "order": 350,
+  "example": {
+    "zh": {
+      "question": "两篇文章对同一问题看法不同，怎么放进同一段？",
+      "answer": "先指出分歧，再给出各自的依据。试着填完这句 “While A attributes the change to ___, B points to ___.” 接着解释哪一项证据更能支持你的论点。"
+    },
+    "en": {
+      "question": "How do I bring two conflicting sources into one paragraph?",
+      "answer": "Name the disagreement. Try “While A attributes the change to ___, B points to ___.” Then explain which evidence best supports your claim and why."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "zh": "AP 计算机科学 A",
+  "en": "AP Computer Science A",
+  "group": "ap",
+  "subject": "math",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "keywords": [
+    "Java",
+    "CSA"
+  ],
+  "order": 70,
+  "example": {
+    "zh": {
+      "question": "为什么从 ArrayList 删除相邻的两个零，总会漏掉一个？",
+      "answer": "删掉第一个零后，第二个零移到了原来的位置。如果索引继续递增，就会跳过它。试试从末尾往前遍历。"
+    },
+    "en": {
+      "question": "Why does my ArrayList loop miss the second of two adjacent zeros?",
+      "answer": "Removing the first zero shifts the next one into its place. Advancing the index skips it. Trace the same list backwards to avoid the skip."
+    }
+  }
+}

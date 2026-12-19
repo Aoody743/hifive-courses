@@ -1,0 +1,22 @@
+{
+  "zh": "西班牙语",
+  "en": "Spanish",
+  "group": "languages",
+  "subject": "other",
+  "grades": [
+    "Y10",
+    "Y11",
+    "Y12"
+  ],
+  "order": 510,
+  "example": {
+    "zh": {
+      "question": "西班牙语里 ser 和 estar 都能接 aburrido，意思一样吗？",
+      "answer": "Soy aburrido 表示“我是个无趣的人”，Estoy aburrido 表示“我现在感到无聊”。注意一个在描述特征，一个在表达感受。"
+    },
+    "en": {
+      "question": "What changes when I use ser or estar with aburrido?",
+      "answer": "Soy aburrido means I am a boring person. Estoy aburrido means I feel bored. Compare a personal quality with a current feeling."
+    }
+  }
+}

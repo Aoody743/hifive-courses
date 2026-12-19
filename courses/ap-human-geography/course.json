@@ -1,0 +1,22 @@
+{
+  "zh": "AP 人文地理",
+  "en": "AP Human Geography",
+  "group": "ap",
+  "subject": "society",
+  "grades": [
+    "Y10",
+    "Y11",
+    "Y12"
+  ],
+  "order": 130,
+  "example": {
+    "zh": {
+      "question": "地图上人口最多的地区，为什么颜色反而最浅？",
+      "answer": "先看图例。如果颜色代表人口密度，面积很大的地区即使总人口多，每平方千米的人数也可能很少。"
+    },
+    "en": {
+      "question": "Why is the most populous region the palest area on this map?",
+      "answer": "Check the legend. A density map shows people per square kilometer. A large region can have many residents spread over a vast area."
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "zh": "Y12 English 12",
+  "en": "Y12 English 12",
+  "group": "english",
+  "subject": "english",
+  "grades": [
+    "Y12"
+  ],
+  "order": 430,
+  "example": {
+    "zh": {
+      "question": "比较两首诗时，怎样避免写成两篇独立的赏析？",
+      "answer": "每段围绕同一个问题展开。比如两首诗都写到冬天，一首强调寂静，另一首强调等待。两种写法怎样改变了读者对时间的感受？"
+    },
+    "en": {
+      "question": "How can I compare two poems without writing two separate analyses?",
+      "answer": "Build each paragraph around one question. If one poem presents winter as silence and another as waiting, how does each image shape our sense of time?"
+    }
+  }
+}

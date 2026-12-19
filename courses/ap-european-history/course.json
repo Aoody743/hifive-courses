@@ -1,0 +1,21 @@
+{
+  "zh": "AP 欧洲史",
+  "en": "AP European History",
+  "group": "ap",
+  "subject": "society",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "order": 120,
+  "example": {
+    "zh": {
+      "question": "写工业革命的影响，怎样避免只列发明？",
+      "answer": "沿一天的工作安排来写。比较家庭作坊和工厂里谁决定开工时间，再用工厂规章说明劳动节奏怎样改变。"
+    },
+    "en": {
+      "question": "How can I explain industrialization beyond listing inventions?",
+      "answer": "Follow a working day. Compare who set the hours in a home workshop and a factory, then use a factory rule to show how routines changed."
+    }
+  }
+}

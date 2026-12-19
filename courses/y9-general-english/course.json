@@ -1,0 +1,20 @@
+{
+  "zh": "Y9 General English",
+  "en": "Y9 General English",
+  "group": "english",
+  "subject": "english",
+  "grades": [
+    "Y9"
+  ],
+  "order": 400,
+  "example": {
+    "zh": {
+      "question": "The list of books are long 哪里有问题？",
+      "answer": "主语中心词是单数 list，谓语用 is。去掉修饰语再读一遍，The list is long。"
+    },
+    "en": {
+      "question": "What is wrong with “The list of books are long”?",
+      "answer": "The subject is the singular noun list. Remove the modifier to check the verb, then restore it: The list of books is long."
+    }
+  }
+}

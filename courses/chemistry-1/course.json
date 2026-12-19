@@ -1,0 +1,20 @@
+{
+  "zh": "Y9 化学",
+  "en": "Y9 Chemistry",
+  "group": "stem",
+  "subject": "science",
+  "grades": [
+    "Y9"
+  ],
+  "order": 280,
+  "example": {
+    "zh": {
+      "question": "配平时能改化学式里的下标吗？",
+      "answer": "下标决定每个分子中原子的个数，改动它会改变物质。调整前面的系数，再逐种核对两边的原子数。"
+    },
+    "en": {
+      "question": "Can I change subscripts to balance an equation?",
+      "answer": "Subscripts describe the atoms in each molecule. Change the coefficients and count each element on both sides."
+    }
+  }
+}

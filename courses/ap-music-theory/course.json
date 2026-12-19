@@ -1,0 +1,21 @@
+{
+  "zh": "AP 音乐理论",
+  "en": "AP Music Theory",
+  "group": "ap",
+  "subject": "other",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "order": 160,
+  "example": {
+    "zh": {
+      "question": "属和弦之后明明听到主音，为什么还没结束？",
+      "answer": "检查低音。C 大调里，如果旋律落在 C，低音却到 A，和声可能从属和弦转向六级，形成阻碍终止。"
+    },
+    "en": {
+      "question": "Why can a phrase sound unfinished even if the melody lands on the tonic?",
+      "answer": "Check the bass. In C major, a C in the melody over an A in the bass could belong to a deceptive move from V to vi."
+    }
+  }
+}

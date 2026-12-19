@@ -1,0 +1,21 @@
+{
+  "zh": "AP 商业与个人理财",
+  "en": "AP Business with Personal Finance",
+  "group": "ap",
+  "subject": "society",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "order": 30,
+  "example": {
+    "zh": {
+      "question": "义卖摊位费 120 元，每杯赚 6 元，卖 20 杯就盈利了吗？",
+      "answer": "这 20 杯刚好抵掉摊位费。假设每杯已扣除材料费，且没有其他成本，第 21 杯才带来 6 元利润。"
+    },
+    "en": {
+      "question": "With a ¥120 stall fee and ¥6 per cup after costs, are 20 cups profitable?",
+      "answer": "Twenty cups cover the stall fee exactly. Assuming no other costs, the 21st cup earns your first ¥6 in profit."
+    }
+  }
+}

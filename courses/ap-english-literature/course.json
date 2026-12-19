@@ -1,0 +1,21 @@
+{
+  "zh": "AP 英语文学与写作",
+  "en": "AP English Literature and Composition",
+  "group": "ap",
+  "subject": "english",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "order": 100,
+  "example": {
+    "zh": {
+      "question": "诗里两次写到窗，为什么第二次反而让人觉得压抑？",
+      "answer": "把两次出现时的动词圈出来。第一次“推开”，第二次“望着”，动作变成了凝视，窗也可能从出口变成了阻隔。"
+    },
+    "en": {
+      "question": "Why might a window feel oppressive the second time it appears?",
+      "answer": "Compare the verbs. If the speaker first opens the window and later only stares at it, a possible escape has become a barrier."
+    }
+  }
+}

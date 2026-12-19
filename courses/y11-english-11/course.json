@@ -1,0 +1,20 @@
+{
+  "zh": "Y11 English 11",
+  "en": "Y11 English 11",
+  "group": "english",
+  "subject": "english",
+  "grades": [
+    "Y11"
+  ],
+  "order": 420,
+  "example": {
+    "zh": {
+      "question": "第一人称叙述为什么有时不可靠？",
+      "answer": "留意叙述者的判断与行动之间的落差。比如他说自己很冷静，却把手中的纸揉成一团。读者会更相信哪一个细节？"
+    },
+    "en": {
+      "question": "What makes a first-person narrator unreliable?",
+      "answer": "Look for gaps between claims and actions. A narrator insists he is calm but crushes the paper in his hand. Which detail do you trust?"
+    }
+  }
+}

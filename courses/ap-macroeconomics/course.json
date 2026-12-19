@@ -1,0 +1,22 @@
+{
+  "zh": "AP 宏观经济学",
+  "en": "AP Macroeconomics",
+  "group": "ap",
+  "subject": "society",
+  "grades": [
+    "Y10",
+    "Y11",
+    "Y12"
+  ],
+  "order": 140,
+  "example": {
+    "zh": {
+      "question": "油价上涨时，为什么物价和失业率可能一起升高？",
+      "answer": "生产成本上升使短期总供给曲线左移。总需求不变时，物价水平升高，实际产出下降，企业对劳动力的需求也可能减少。"
+    },
+    "en": {
+      "question": "Why might prices and unemployment rise together after an oil shock?",
+      "answer": "Higher costs shift short-run aggregate supply left. With demand unchanged, the price level rises and output falls. Firms may hire fewer workers."
+    }
+  }
+}

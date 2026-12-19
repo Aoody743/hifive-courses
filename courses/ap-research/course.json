@@ -1,0 +1,24 @@
+{
+  "zh": "AP 研究",
+  "en": "AP Research",
+  "group": "ap",
+  "subject": "other",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "keywords": [
+    "AP Capstone"
+  ],
+  "order": 210,
+  "example": {
+    "zh": {
+      "question": "只调查校队成员，能代表全校学生的运动习惯吗？",
+      "answer": "校队成员有固定训练，样本会偏向运动量较大的人。可以按年级抽样，也可以把研究范围缩小到校队。"
+    },
+    "en": {
+      "question": "Can a survey of athletes describe exercise habits across the school?",
+      "answer": "Scheduled practices favor unusually active respondents. Sample across grades or narrow the research question to school athletes."
+    }
+  }
+}

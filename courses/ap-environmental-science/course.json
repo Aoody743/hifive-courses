@@ -1,0 +1,21 @@
+{
+  "zh": "AP 环境科学",
+  "en": "AP Environmental Science",
+  "group": "ap",
+  "subject": "science",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "order": 110,
+  "example": {
+    "zh": {
+      "question": "学校总用电量涨了，能说明节能计划失败了吗？",
+      "answer": "先把两年的用电量都换算成每人每天的千瓦时，再核对空调使用天数。人数和天气都可能影响总量。"
+    },
+    "en": {
+      "question": "Does higher school electricity use mean our conservation plan failed?",
+      "answer": "Compare kilowatt-hours per person per school day across both years. Check cooling days too, since weather can affect the total."
+    }
+  }
+}

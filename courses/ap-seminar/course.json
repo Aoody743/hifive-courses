@@ -1,0 +1,24 @@
+{
+  "zh": "AP 研讨",
+  "en": "AP Seminar",
+  "group": "ap",
+  "subject": "other",
+  "grades": [
+    "Y10",
+    "Y11"
+  ],
+  "keywords": [
+    "AP Capstone"
+  ],
+  "order": 220,
+  "example": {
+    "zh": {
+      "question": "两篇文章对延迟上课意见相反，怎么放进同一段？",
+      "answer": "找出评价标准。一篇看睡眠时长，一篇看通勤成本。分别交代证据，再讨论增加睡眠的收益能否抵消交通负担。"
+    },
+    "en": {
+      "question": "How can I synthesize opposing views on later school starts?",
+      "answer": "One source measures sleep, the other commuting costs. Present the evidence for each, then weigh extra sleep against the travel burden."
+    }
+  }
+}

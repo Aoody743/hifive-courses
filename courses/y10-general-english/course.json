@@ -1,0 +1,20 @@
+{
+  "zh": "Y10 General English",
+  "en": "Y10 General English",
+  "group": "english",
+  "subject": "english",
+  "grades": [
+    "Y10"
+  ],
+  "order": 410,
+  "example": {
+    "zh": {
+      "question": "段落里连续用三个 this，怎么避免指代不清？",
+      "answer": "给 this 补一个概括前句的名词。如果前句说通勤时间翻倍，下一句可以用 This longer commute 开头。"
+    },
+    "en": {
+      "question": "How do I make repeated uses of “this” clearer?",
+      "answer": "Add a noun that names the idea. If the preceding sentence says travel time doubled, start the next with “This longer commute”."
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "zh": "AP 微观经济学",
+  "en": "AP Microeconomics",
+  "group": "ap",
+  "subject": "society",
+  "grades": [
+    "Y10",
+    "Y11",
+    "Y12"
+  ],
+  "order": 150,
+  "example": {
+    "zh": {
+      "question": "政府向商家征税，为什么买家也会承担一部分？",
+      "answer": "画出税前均衡价，再标出买家支付价和卖家实收价。买家多付的部分就是买家的税负，需求越缺乏弹性，买家通常承担得越多。"
+    },
+    "en": {
+      "question": "Why do buyers bear part of a tax collected from sellers?",
+      "answer": "Mark the original price and the new prices paid and received. Buyers bear the increase in what they pay. Less elastic demand usually means a larger share for buyers."
+    }
+  }
+}

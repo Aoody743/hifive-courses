@@ -1,0 +1,22 @@
+{
+  "zh": "AP 物理 2",
+  "en": "AP Physics 2: Algebra-Based",
+  "group": "ap",
+  "subject": "science",
+  "grades": [
+    "Y10",
+    "Y11",
+    "Y12"
+  ],
+  "order": 170,
+  "example": {
+    "zh": {
+      "question": "气体绕一圈回到初态，吸收的净热量一定为零吗？",
+      "answer": "内能变化为零，净吸热量等于气体对外做的净功。在压强与体积的关系图里，顺时针回路围出的面积就是正的净功。"
+    },
+    "en": {
+      "question": "Must net heat be zero in a gas cycle?",
+      "answer": "Internal energy returns to its starting value. Net heat equals net work done by the gas, the enclosed area for a clockwise pressure-volume loop."
+    }
+  }
+}

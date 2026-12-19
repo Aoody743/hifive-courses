@@ -1,0 +1,21 @@
+{
+  "zh": "AP 物理 C：电磁学",
+  "en": "AP Physics C: Electricity and Magnetism",
+  "group": "ap",
+  "subject": "science",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "order": 180,
+  "example": {
+    "zh": {
+      "question": "闭合曲面的电通量为零，曲面上各点的电场也为零吗？",
+      "answer": "把一个空球面放在匀强电场中。穿入和穿出的通量恰好抵消，但每一点都有电场。"
+    },
+    "en": {
+      "question": "Does zero flux imply zero electric field everywhere on a closed surface?",
+      "answer": "Put an empty sphere in a uniform field. Incoming and outgoing flux cancel, yet the field is nonzero at every point."
+    }
+  }
+}
