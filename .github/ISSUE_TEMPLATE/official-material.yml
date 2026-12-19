@@ -1,0 +1,32 @@
+name: 提交官方资料来源
+description: 提供发布机构的公开链接，供维护者核实出处和转载许可。
+title: "【官方资料】"
+body:
+  - type: markdown
+    attributes:
+      value: 这份表单会公开。只提交公开链接，请勿粘贴原文、上传附件或提供带登录凭证的链接。
+  - type: input
+    id: course
+    attributes:
+      label: 课程名称
+    validations:
+      required: true
+  - type: input
+    id: publisher
+    attributes:
+      label: 发布机构
+      description: 请填写官方文件或发布页上标明的机构名称。
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 官方文件或发布页链接
+      description: 请直接粘贴发布机构网站上无需登录即可访问的网址。
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 适用范围与转载许可（选填）
+      description: 可以说明资料名称、版本、适用年级和章节。如有公开的授权说明，请附链接。

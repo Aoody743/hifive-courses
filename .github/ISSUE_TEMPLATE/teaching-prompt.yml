@@ -1,0 +1,26 @@
+name: 贡献教学提示词
+description: 建议某门课的讲解步骤、纠错方式或术语用法。
+title: "【教学提示词】"
+body:
+  - type: markdown
+    attributes:
+      value: 这份表单会公开。请用原创示例，勿贴私人对话、个人信息或未公开试题。教学建议请勿写成官方要求。
+  - type: input
+    id: course
+    attributes:
+      label: 课程名称与适用年级
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: 你希望如何讲解？
+      description: 可以直接写一段提示词，说明遇到什么问题时应该怎样引导学生。
+      placeholder: 例如，学生把平均速度和平均速率混淆时，先请他分别标出位移与路程，再比较计算结果。
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 这样讲能解决什么问题？（选填）
+      description: 可以补充常见误区、适用题型或一段原创问答。

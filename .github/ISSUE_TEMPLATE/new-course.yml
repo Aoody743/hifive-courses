@@ -1,0 +1,33 @@
+name: 建议新课程
+description: 推荐课程目录里还没有的课，说明适用年级和学习内容。
+title: "【新课程】"
+body:
+  - type: markdown
+    attributes:
+      value: 请先搜索现有课程。表单会公开，请勿填写师生姓名、联系方式或上传未获授权的教材和试题。
+  - type: input
+    id: course
+    attributes:
+      label: 课程名称
+      description: 知道中英文名称的话，可以一起填写。
+    validations:
+      required: true
+  - type: input
+    id: grades
+    attributes:
+      label: 适用年级
+      placeholder: 例如，十年级和十一年级
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 这门课主要学什么？
+      description: 写出一两个主题，以及希望获得哪方面的学习帮助。
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: 原创例题和解答（选填）
+      description: 可以用一道自己编写的小题展示这门课的特点。
