@@ -1,0 +1,18 @@
+{
+  "zh": "线性代数（荣誉课程）",
+  "en": "Linear Algebra (Honors)",
+  "subject": "math",
+  "group": "stem",
+  "grades": ["Y11", "Y12"],
+  "keywords": ["线性代数", "linear algebra", "矩阵", "matrix", "行列式", "determinant", "特征值", "eigenvalue"],
+  "example": {
+    "zh": {
+      "question": "矩阵 A = [[2,1],[0,2]] 的特征值 2 出现两次，它一定能对角化吗？",
+      "answer": "不一定。先算 A − 2I = [[0,1],[0,0]]，解 (A−2I)v = 0 只得到一个线性无关的特征向量，几何重数 1 小于代数重数 2。这是剪切矩阵，缺少足够的特征向量，不能对角化。"
+    },
+    "en": {
+      "question": "Eigenvalue 2 appears twice for A = [[2,1],[0,2]]. Must A be diagonalizable?",
+      "answer": "No. First compute A − 2I = [[0,1],[0,0]]. Solving (A−2I)v = 0 gives only one independent eigenvector, so geometric multiplicity 1 is below algebraic multiplicity 2. This shear matrix lacks enough eigenvectors and cannot be diagonalized."
+    }
+  }
+}
