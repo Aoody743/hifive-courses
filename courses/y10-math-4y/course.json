@@ -1,0 +1,26 @@
+{
+  "zh": "Y10 四年制数学",
+  "en": "Y10 Mathematics (4-year)",
+  "group": "stem",
+  "subject": "math",
+  "grades": [
+    "Y10"
+  ],
+  "order": 301,
+  "example": {
+    "zh": {
+      "question": "二次方程有重根时，抛物线为什么只碰一下横轴？",
+      "answer": "配方后看顶点。重根对应的顶点正好落在横轴上，顶点两侧的函数值同号，所以曲线没有穿过横轴。"
+    },
+    "en": {
+      "question": "Why does a parabola just touch the axis at a double root?",
+      "answer": "Complete the square. The vertex lies on the axis and the function has the same sign on either side of that point."
+    }
+  },
+  "y10Program": 4,
+  "keywords": [
+    "Y10 数学",
+    "4年制数学",
+    "数学四年制"
+  ]
+}

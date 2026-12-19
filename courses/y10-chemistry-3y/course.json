@@ -1,0 +1,26 @@
+{
+  "zh": "Y10 三年制化学",
+  "en": "Y10 Chemistry (3-year)",
+  "group": "stem",
+  "subject": "science",
+  "grades": [
+    "Y10"
+  ],
+  "order": 320,
+  "example": {
+    "zh": {
+      "question": "反应物质量较少，是否一定先耗尽？",
+      "answer": "把质量分别换算为物质的量，再各自除以配平后的系数。比值最小的反应物先耗尽。"
+    },
+    "en": {
+      "question": "Does the reactant with less mass always run out first?",
+      "answer": "Convert each mass to moles and divide by its balanced coefficient. The smallest ratio identifies the limiting reactant."
+    }
+  },
+  "y10Program": 3,
+  "keywords": [
+    "Y10 化学",
+    "3年制化学",
+    "化学三年制"
+  ]
+}

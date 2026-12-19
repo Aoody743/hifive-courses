@@ -1,0 +1,26 @@
+{
+  "zh": "离散数学（荣誉课程）",
+  "en": "Discrete Mathematics (Honors)",
+  "subject": "math",
+  "group": "stem",
+  "grades": [
+    "Y11",
+    "Y12"
+  ],
+  "keywords": [
+    "组合",
+    "图论",
+    "graph theory",
+    "induction"
+  ],
+  "example": {
+    "zh": {
+      "question": "从 5 人中选 2 名代表，为什么要把 5 × 4 除以 2？",
+      "answer": "两人职责相同，先选甲再选乙与先选乙再选甲对应同一组。因此共有 10 组。"
+    },
+    "en": {
+      "question": "Why divide 5 × 4 by 2 when choosing two representatives?",
+      "answer": "The two roles are identical. Each pair appears twice in the ordered count, giving 10 pairs."
+    }
+  }
+}

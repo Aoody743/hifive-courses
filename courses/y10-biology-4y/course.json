@@ -1,0 +1,26 @@
+{
+  "zh": "Y10 四年制生物",
+  "en": "Y10 Biology (4-year)",
+  "group": "stem",
+  "subject": "science",
+  "grades": [
+    "Y10"
+  ],
+  "order": 331,
+  "example": {
+    "zh": {
+      "question": "两株显性表型的植物，后代为什么会出现隐性表型？",
+      "answer": "在单基因完全显性模型下，若双亲都是杂合子，后代从双方各获得一个隐性等位基因的概率是四分之一。"
+    },
+    "en": {
+      "question": "How can two plants with a dominant trait have recessive offspring?",
+      "answer": "With complete dominance at one locus, two heterozygous parents each pass on the recessive allele half the time. A quarter of offspring inherit both copies."
+    }
+  },
+  "y10Program": 4,
+  "keywords": [
+    "Y10 生物",
+    "4年制生物",
+    "生物四年制"
+  ]
+}

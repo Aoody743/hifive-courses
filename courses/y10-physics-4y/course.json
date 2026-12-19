@@ -1,0 +1,26 @@
+{
+  "zh": "Y10 四年制物理",
+  "en": "Y10 Physics (4-year)",
+  "group": "stem",
+  "subject": "science",
+  "grades": [
+    "Y10"
+  ],
+  "order": 311,
+  "example": {
+    "zh": {
+      "question": "摆动 20 次用了 35.62 秒，周期该写几位？",
+      "answer": "20 是准确的计数。用总时间除以 20，单次周期写作 1.781 秒，保留四位有效数字。原始记录里也要写明计时单位。"
+    },
+    "en": {
+      "question": "Twenty swings took 35.62 seconds. How should I report the period?",
+      "answer": "The count is exact. Divide by 20 and report 1.781 s to four significant figures. Keep units in the raw data table."
+    }
+  },
+  "y10Program": 4,
+  "keywords": [
+    "Y10 物理",
+    "4年制物理",
+    "物理四年制"
+  ]
+}

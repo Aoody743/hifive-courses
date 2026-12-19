@@ -1,0 +1,26 @@
+{
+  "zh": "CP",
+  "en": "CP",
+  "group": "english",
+  "subject": "english",
+  "grades": [
+    "Y10"
+  ],
+  "y10Program": 3,
+  "order": 360,
+  "example": {
+    "zh": {
+      "question": "把 “She closed the door” 里的 closed 换成 slammed，语气有什么变化？",
+      "answer": "Closed 只写了动作。Slammed 让人听到关门的巨响，暗示她用了力。再看前一句，她刚和谁说过话？"
+    },
+    "en": {
+      "question": "What changes if I replace “closed” with “slammed” in “She closed the door”?",
+      "answer": "“Closed” tells us what she did. “Slammed” lets us hear the force of it. What did she hear just before she left that might explain her reaction?"
+    }
+  },
+  "keywords": [
+    "Critical Perspectives",
+    "Pre-AP English",
+    "Y10 CP"
+  ]
+}
